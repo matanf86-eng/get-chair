@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "383806101392",
+    "project_id": "get-chair",
+    "storage_bucket": "get-chair.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:383806101392:android:eed58c333178fe57eb8515",
+        "android_client_info": {
+          "package_name": "com.getchair.get_chair"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLvlPBwvIljO58mLDUuSn2dYldfVhJKWc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
